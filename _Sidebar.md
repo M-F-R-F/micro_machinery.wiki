@@ -1,6 +1,6 @@
 ## 基本信息
 
-* [矿物]
+* [矿物](https://github.com/dbydd/micro_machinery/wiki/%E7%9F%BF%E7%89%A9)
 * [方块]
     * [机器外壳]
     * [线圈块]
