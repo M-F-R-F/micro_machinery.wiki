@@ -7,15 +7,15 @@
     * [管道](https://github.com/dbydd/micro_machinery/wiki/%E7%AE%A1%E9%81%93)
     * [废金属块](https://github.com/dbydd/micro_machinery/wiki/%E5%BA%9F%E9%87%91%E5%B1%9E%E5%9D%97)
 * [工具]
-    * [锤子]
+    * [锤子](https://github.com/dbydd/micro_machinery/wiki/%E9%94%A4%E5%AD%90)
 * [物品]
-* [食品]
+* [食品](https://github.com/dbydd/micro_machinery/wiki/%E9%A3%9F%E5%93%81)
 
 ## 单方块机器
 
-* [砧]
-* [窑]
-* [车床]
+* [砧](https://github.com/dbydd/micro_machinery/wiki/%E7%A0%A7)
+* [窑](https://github.com/dbydd/micro_machinery/wiki/%E7%AA%91)
+* [车床](https://github.com/dbydd/micro_machinery/wiki/%E8%BD%A6%E5%BA%8A)
 * [切割机]
 * [离心机]
 * [电解机]
