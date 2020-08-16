@@ -4,7 +4,7 @@
 * [方块]
     * [机械方块](https://github.com/dbydd/micro_machinery/wiki/%E6%9C%BA%E6%A2%B0%E6%96%B9%E5%9D%97)
     * [线圈块](https://github.com/dbydd/micro_machinery/wiki/%E7%BA%BF%E5%9C%88%E5%9D%97)
-    * [管道]
+    * [管道](https://github.com/dbydd/micro_machinery/wiki/%E7%AE%A1%E9%81%93)
     * [废金属块]
 * [工具]
     * [锤子]
