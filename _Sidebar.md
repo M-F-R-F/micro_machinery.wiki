@@ -2,7 +2,7 @@
 
 * [矿物](https://github.com/dbydd/micro_machinery/wiki/%E7%9F%BF%E7%89%A9)
 * [方块]
-    * [机器外壳](https://github.com/dbydd/micro_machinery/wiki/%E6%9C%BA%E6%A2%B0%E6%96%B9%E5%9D%97)
+    * [机械方块](https://github.com/dbydd/micro_machinery/wiki/%E6%9C%BA%E6%A2%B0%E6%96%B9%E5%9D%97)
     * [线圈块]
     * [管道]
     * [废金属块]
