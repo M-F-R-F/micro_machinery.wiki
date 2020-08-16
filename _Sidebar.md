@@ -8,8 +8,6 @@
     * [废金属块](https://github.com/dbydd/micro_machinery/wiki/%E5%BA%9F%E9%87%91%E5%B1%9E%E5%9D%97)
 * [工具]
     * [锤子]
-    * [剑]
-    * [斧头]
 * [物品]
 * [食品]
 
