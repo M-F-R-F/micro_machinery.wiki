@@ -27,7 +27,7 @@
 ## 发电设备
 
 * [手动发电机]
-* [火力发电机]
+* [火力发电机](https://github.com/dbydd/micro_machinery/wiki/%E7%81%AB%E5%8A%9B%E5%8F%91%E7%94%B5%E6%9C%BA)
 * [火电厂]
 
 ## 多方块机器
