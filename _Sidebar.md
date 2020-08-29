@@ -21,7 +21,7 @@
 * [离心机](https://github.com/dbydd/micro_machinery/wiki/%E7%A6%BB%E5%BF%83%E6%9C%BA)
 * [电解机](https://github.com/dbydd/micro_machinery/wiki/%E7%94%B5%E8%A7%A3%E6%9C%BA)
 * [激光蚀刻机](https://github.com/dbydd/micro_machinery/wiki/%E6%BF%80%E5%85%89%E8%9A%80%E5%88%BB%E6%9C%BA)
-* [金属雾化器]
+* [金属雾化器](https://github.com/dbydd/micro_machinery/wiki/%E9%87%91%E5%B1%9E%E9%9B%BE%E5%8C%96%E6%9C%BA)
 * [电动泵]
 * [焊接室]
 
