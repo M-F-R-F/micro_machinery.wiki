@@ -18,7 +18,7 @@
 * [窑](https://github.com/dbydd/micro_machinery/wiki/%E7%AA%91)
 * [车床](https://github.com/dbydd/micro_machinery/wiki/%E8%BD%A6%E5%BA%8A)
 * [切割机](https://github.com/dbydd/micro_machinery/wiki/%E5%88%87%E5%89%B2%E6%9C%BA)
-* [离心机]
+* [离心机](https://github.com/dbydd/micro_machinery/wiki/%E7%A6%BB%E5%BF%83%E6%9C%BA)
 * [电解机]
 * [激光蚀刻机]
 * [金属雾化器]
