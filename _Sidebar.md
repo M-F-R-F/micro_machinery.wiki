@@ -23,7 +23,7 @@
 * [激光蚀刻机](https://github.com/dbydd/micro_machinery/wiki/%E6%BF%80%E5%85%89%E8%9A%80%E5%88%BB%E6%9C%BA)
 * [金属雾化器](https://github.com/dbydd/micro_machinery/wiki/%E9%87%91%E5%B1%9E%E9%9B%BE%E5%8C%96%E6%9C%BA)
 * [电动泵](https://github.com/dbydd/micro_machinery/wiki/%E7%94%B5%E5%8A%A8%E6%B3%B5)
-* [焊接室]
+* [焊接室](https://github.com/dbydd/micro_machinery/wiki/%E7%84%8A%E6%8E%A5%E5%AE%A4)
 
 ## 发电设备
 
