@@ -41,7 +41,7 @@
 
 * [仓鼠轮发电机](https://github.com/dbydd/micro_machinery/wiki/%E6%89%8B%E5%8A%A8%E5%8F%91%E7%94%B5%E6%9C%BA)
 * [火力发电机](https://github.com/dbydd/micro_machinery/wiki/%E7%81%AB%E5%8A%9B%E5%8F%91%E7%94%B5%E6%9C%BA)
-* [汽轮机](https://github.com/dbydd/micro_machinery/wiki/%E7%81%AB%E7%94%B5%E5%8E%82)
+* [汽轮机](https://github.com/M-F-R-F/micro_machinery/wiki/%E6%B1%BD%E8%BD%AE%E6%9C%BA)
 
 ## 多方块机器
 
