@@ -3,44 +3,55 @@
 * [矿物](https://github.com/dbydd/micro_machinery/wiki/%E7%9F%BF%E7%89%A9)
 * [方块]
     * [机械方块](https://github.com/dbydd/micro_machinery/wiki/%E6%9C%BA%E6%A2%B0%E6%96%B9%E5%9D%97)
-    * [线圈块](https://github.com/dbydd/micro_machinery/wiki/%E7%BA%BF%E5%9C%88%E5%9D%97)
-    * [管道](https://github.com/dbydd/micro_machinery/wiki/%E7%AE%A1%E9%81%93)
+    * [机器模块](https://github.com/dbydd/micro_machinery/wiki/%E7%AE%A1%E9%81%93)
     * [废金属块](https://github.com/dbydd/micro_machinery/wiki/%E5%BA%9F%E9%87%91%E5%B1%9E%E5%9D%97)
+    * [耐火砖块]()
+    * [储罐方块]()
 * [工具]
     * [锤子](https://github.com/dbydd/micro_machinery/wiki/%E9%94%A4%E5%AD%90)
     * [勘矿镐](https://github.com/dbydd/micro_machinery/wiki/%E5%8B%98%E7%9F%BF%E9%95%90)
+    * [激光钻头]()
+    * [剑]()
 * [物品]
-* [食品](https://github.com/dbydd/micro_machinery/wiki/%E9%A3%9F%E5%93%81)
+    * [食品](https://github.com/dbydd/micro_machinery/wiki/%E9%A3%9F%E5%93%81)
+    * [飞轮]()
+    * [便携飞轮电池]()
+    * [涡轮]()
+    * [马达]()
+    * [单晶硅]()
+    * [芯片]()
+    * [零部件]()
+    * [激光发生器]()
+    * [等离子发生器]()
+    * [配置卡]()
+    * [石墨耐火砖]()
 
 ## 单方块机器
 
 * [砧](https://github.com/dbydd/micro_machinery/wiki/%E7%A0%A7)
-* [窑](https://github.com/dbydd/micro_machinery/wiki/%E7%AA%91)
 * [车床](https://github.com/dbydd/micro_machinery/wiki/%E8%BD%A6%E5%BA%8A)
 * [切割机](https://github.com/dbydd/micro_machinery/wiki/%E5%88%87%E5%89%B2%E6%9C%BA)
 * [离心机](https://github.com/dbydd/micro_machinery/wiki/%E7%A6%BB%E5%BF%83%E6%9C%BA)
 * [电解机](https://github.com/dbydd/micro_machinery/wiki/%E7%94%B5%E8%A7%A3%E6%9C%BA)
-* [激光蚀刻机](https://github.com/dbydd/micro_machinery/wiki/%E6%BF%80%E5%85%89%E8%9A%80%E5%88%BB%E6%9C%BA)
 * [金属雾化器](https://github.com/dbydd/micro_machinery/wiki/%E9%87%91%E5%B1%9E%E9%9B%BE%E5%8C%96%E6%9C%BA)
 * [电动泵](https://github.com/dbydd/micro_machinery/wiki/%E7%94%B5%E5%8A%A8%E6%B3%B5)
-* [焊接室](https://github.com/dbydd/micro_machinery/wiki/%E7%84%8A%E6%8E%A5%E5%AE%A4)
 
 ## 发电设备
 
-* [手动发电机](https://github.com/dbydd/micro_machinery/wiki/%E6%89%8B%E5%8A%A8%E5%8F%91%E7%94%B5%E6%9C%BA)
+* [仓鼠轮发电机](https://github.com/dbydd/micro_machinery/wiki/%E6%89%8B%E5%8A%A8%E5%8F%91%E7%94%B5%E6%9C%BA)
 * [火力发电机](https://github.com/dbydd/micro_machinery/wiki/%E7%81%AB%E5%8A%9B%E5%8F%91%E7%94%B5%E6%9C%BA)
-* [火电厂](https://github.com/dbydd/micro_machinery/wiki/%E7%81%AB%E7%94%B5%E5%8E%82)
+* [汽轮机](https://github.com/dbydd/micro_machinery/wiki/%E7%81%AB%E7%94%B5%E5%8E%82)
 
 ## 多方块机器
 
-* [高炉]
+* [窑炉]
 * [电力高炉]
 * [锻压机]
 * [浇注机]
 * [连铸机]
 * [反应釜]
 * [破碎机]
-* [电磁选矿机]
+* [浓密机]
 * [单晶炉]
 * [数控机床]
 * [真空冶炼炉]
