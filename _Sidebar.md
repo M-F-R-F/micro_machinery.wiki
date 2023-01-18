@@ -1,20 +1,20 @@
 ## 基本信息
 
-* [矿物](https://github.com/dbydd/micro_machinery/wiki/%E7%9F%BF%E7%89%A9)
+* [矿物](https://github.com/M-F-R-F/micro_machinery/wiki/%E7%9F%BF%E7%89%A9)
 * [方块]
-    * [机械方块](https://github.com/dbydd/micro_machinery/wiki/%E6%9C%BA%E6%A2%B0%E6%96%B9%E5%9D%97)
+    * [机械方块](https://github.com/M-F-R-F/micro_machinery/wiki/%E6%9C%BA%E6%A2%B0%E6%96%B9%E5%9D%97)
     * [机械模块]()
-    * [管道](https://github.com/dbydd/micro_machinery/wiki/%E7%AE%A1%E9%81%93)
-    * [废金属块](https://github.com/dbydd/micro_machinery/wiki/%E5%BA%9F%E9%87%91%E5%B1%9E%E5%9D%97)
+    * [管道](https://github.com/M-F-R-F/micro_machinery/wiki/%E7%AE%A1%E9%81%93)
+    * [废金属块](https://github.com/M-F-R-F/micro_machinery/wiki/%E5%BA%9F%E9%87%91%E5%B1%9E%E5%9D%97)
     * [耐火砖块]()
     * [储罐方块]()
 * [工具]
-    * [锤子](https://github.com/dbydd/micro_machinery/wiki/%E9%94%A4%E5%AD%90)
-    * [勘矿镐](https://github.com/dbydd/micro_machinery/wiki/%E5%8B%98%E7%9F%BF%E9%95%90)
+    * [锤子](https://github.com/M-F-R-F/micro_machinery/wiki/%E9%94%A4%E5%AD%90)
+    * [勘矿镐](https://github.com/M-F-R-F/micro_machinery/wiki/%E5%8B%98%E7%9F%BF%E9%95%90)
     * [激光钻头]()
     * [剑]()
 * [物品]
-    * [食品](https://github.com/dbydd/micro_machinery/wiki/%E9%A3%9F%E5%93%81)
+    * [食品](https://github.com/M-F-R-F/micro_machinery/wiki/%E9%A3%9F%E5%93%81)
     * [飞轮]()
     * [便携飞轮电池]()
     * [涡轮]()
