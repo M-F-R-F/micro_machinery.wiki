@@ -47,10 +47,10 @@
 ## 多方块机器
 
 * [窑炉](https://github.com/M-F-R-F/micro_machinery/wiki/%E7%AA%91%E7%82%89)
-* [电力高炉]()
-* [锻压机]()
-* [浇注机]()
-* [连铸机]()
+* [电力高炉](https://github.com/M-F-R-F/micro_machinery/wiki/%E7%94%B5%E5%8A%9B%E9%AB%98%E7%82%89)
+* [锻压机](https://github.com/M-F-R-F/micro_machinery/wiki/%E9%94%BB%E5%8E%8B%E6%9C%BA)
+* [浇注机](https://github.com/M-F-R-F/micro_machinery/wiki/%E6%B5%87%E6%B3%A8%E6%9C%BA)
+* [连铸机](https://github.com/M-F-R-F/micro_machinery/wiki/%E8%BF%9E%E9%93%B8%E6%9C%BA)
 * [反应釜]()
 * [破碎机]()
 * [浓密机]()
