@@ -53,12 +53,12 @@
 * [连铸机](https://github.com/M-F-R-F/micro_machinery/wiki/%E8%BF%9E%E9%93%B8%E6%9C%BA)
 * [反应釜](https://github.com/M-F-R-F/micro_machinery/wiki/%E5%8F%8D%E5%BA%94%E9%87%9C)
 * [破碎机](https://github.com/M-F-R-F/micro_machinery/wiki/%E7%A0%B4%E7%A2%8E%E6%9C%BA)
-* [浓密机]()
-* [单晶炉]()
-* [数控机床]()
-* [真空冶炼炉]()
+* [浓密机](https://github.com/M-F-R-F/micro_machinery/wiki/%E6%B5%93%E5%AF%86%E6%9C%BA)
+* [单晶炉](https://github.com/M-F-R-F/micro_machinery/wiki/%E5%8D%95%E6%99%B6%E7%82%89)
+* [数控机床](https://github.com/M-F-R-F/micro_machinery/wiki/%E6%95%B0%E6%8E%A7%E6%9C%BA%E5%BA%8A)
+* [真空冶金炉](https://github.com/M-F-R-F/micro_machinery/wiki/%E7%9C%9F%E7%A9%BA%E5%86%B6%E9%87%91%E7%82%89)
 
 ## 容器
 
-* [球形储罐]()
-* [飞轮储能装置]()
+* [球形储罐](https://github.com/M-F-R-F/micro_machinery/wiki/%E7%90%83%E5%BD%A2%E5%82%A8%E7%BD%90)
+* [大型飞轮蓄电池](https://github.com/M-F-R-F/micro_machinery/wiki/%E5%A4%A7%E5%9E%8B%E9%A3%9E%E8%BD%AE%E8%93%84%E7%94%B5%E6%B1%A0)
