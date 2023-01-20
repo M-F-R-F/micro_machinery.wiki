@@ -20,12 +20,12 @@
     * [涡轮](https://github.com/M-F-R-F/micro_machinery/wiki/%E6%B6%A1%E8%BD%AE)
     * [马达](https://github.com/M-F-R-F/micro_machinery/wiki/%E9%A9%AC%E8%BE%BE)
     * [单晶硅](https://github.com/M-F-R-F/micro_machinery/wiki/%E5%8D%95%E6%99%B6%E7%A1%85)
-    * [芯片]()
-    * [零部件]()
-    * [激光发生器]()
-    * [等离子发生器]()
-    * [配置卡]()
-    * [石墨耐火砖]()
+    * [芯片](https://github.com/M-F-R-F/micro_machinery/wiki/%E8%8A%AF%E7%89%87)
+    * [零部件](https://github.com/M-F-R-F/micro_machinery/wiki/%E9%9B%B6%E9%83%A8%E4%BB%B6)
+    * [激光发生器](https://github.com/M-F-R-F/micro_machinery/wiki/%E6%BF%80%E5%85%89%E5%8F%91%E7%94%9F%E5%99%A8)
+    * [等离子发生器](https://github.com/M-F-R-F/micro_machinery/wiki/%E7%AD%89%E7%A6%BB%E5%AD%90%E5%8F%91%E7%94%9F%E5%99%A8)
+    * [配置卡](https://github.com/M-F-R-F/micro_machinery/wiki/%E9%85%8D%E7%BD%AE%E5%8D%A1)
+    * [石墨耐火砖](https://github.com/M-F-R-F/micro_machinery/wiki/%E7%9F%B3%E5%A2%A8%E8%80%90%E7%81%AB%E8%BD%AC)
 
 ## 单方块机器
 
@@ -42,10 +42,11 @@
 * [仓鼠轮发电机](https://github.com/dbydd/micro_machinery/wiki/%E6%89%8B%E5%8A%A8%E5%8F%91%E7%94%B5%E6%9C%BA)
 * [火力发电机](https://github.com/dbydd/micro_machinery/wiki/%E7%81%AB%E5%8A%9B%E5%8F%91%E7%94%B5%E6%9C%BA)
 * [汽轮机](https://github.com/M-F-R-F/micro_machinery/wiki/%E6%B1%BD%E8%BD%AE%E6%9C%BA)
+* [蒸汽锅炉](https://github.com/M-F-R-F/micro_machinery/wiki/%E8%92%B8%E6%B1%BD%E9%94%85%E7%82%89)
 
 ## 多方块机器
 
-* [窑炉]()
+* [窑炉](https://github.com/M-F-R-F/micro_machinery/wiki/%E7%AA%91%E7%82%89)
 * [电力高炉]()
 * [锻压机]()
 * [浇注机]()
